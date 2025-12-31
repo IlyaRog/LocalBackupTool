@@ -1,0 +1,14 @@
+/home/ilyarog/RiderProjects/LocalBackupTool/LocalBackupTool.Console/bin/Debug/net9.0/LocalBackupTool.Console
+/home/ilyarog/RiderProjects/LocalBackupTool/LocalBackupTool.Console/bin/Debug/net9.0/LocalBackupTool.Console.deps.json
+/home/ilyarog/RiderProjects/LocalBackupTool/LocalBackupTool.Console/bin/Debug/net9.0/LocalBackupTool.Console.runtimeconfig.json
+/home/ilyarog/RiderProjects/LocalBackupTool/LocalBackupTool.Console/bin/Debug/net9.0/LocalBackupTool.Console.dll
+/home/ilyarog/RiderProjects/LocalBackupTool/LocalBackupTool.Console/bin/Debug/net9.0/LocalBackupTool.Console.pdb
+/home/ilyarog/RiderProjects/LocalBackupTool/LocalBackupTool.Console/obj/Debug/net9.0/LocalBackupTool.Console.GeneratedMSBuildEditorConfig.editorconfig
+/home/ilyarog/RiderProjects/LocalBackupTool/LocalBackupTool.Console/obj/Debug/net9.0/LocalBackupTool.Console.AssemblyInfoInputs.cache
+/home/ilyarog/RiderProjects/LocalBackupTool/LocalBackupTool.Console/obj/Debug/net9.0/LocalBackupTool.Console.AssemblyInfo.cs
+/home/ilyarog/RiderProjects/LocalBackupTool/LocalBackupTool.Console/obj/Debug/net9.0/LocalBackupTool.Console.csproj.CoreCompileInputs.cache
+/home/ilyarog/RiderProjects/LocalBackupTool/LocalBackupTool.Console/obj/Debug/net9.0/LocalBackupTool.Console.dll
+/home/ilyarog/RiderProjects/LocalBackupTool/LocalBackupTool.Console/obj/Debug/net9.0/refint/LocalBackupTool.Console.dll
+/home/ilyarog/RiderProjects/LocalBackupTool/LocalBackupTool.Console/obj/Debug/net9.0/LocalBackupTool.Console.pdb
+/home/ilyarog/RiderProjects/LocalBackupTool/LocalBackupTool.Console/obj/Debug/net9.0/LocalBackupTool.Console.genruntimeconfig.cache
+/home/ilyarog/RiderProjects/LocalBackupTool/LocalBackupTool.Console/obj/Debug/net9.0/ref/LocalBackupTool.Console.dll
